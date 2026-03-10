@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Animate</title>
+    <script src="jquery.js"></script>
+    <style>
+
+        #div1
+              {
+                height: 15%;
+                width: 100px;
+                background-color: rgb(0, 20, 14);
+                color:whitesmoke;
+                text-align: center;
+                padding: 30px;
+                position:relative;
+             }
+        
+       </style>
+</head>
+<body>
+
+  <div id="div1">
+        <h2>HELLO WORLD!</h2>
+    </div> 
+
+    <br><br>
+    <button type="submit" id="btnanimate">Animate</button>
+
+    <script>
+    
+            // Animate Method
+
+            $("#btnanimate").click(function()
+            {
+            $("#div1").animate(
+            {
+            left : '150px',
+            width : '300px',
+            fontSize: '35px',
+            borderWidth: '5px',
+            height: '300px'
+            }, "fast")
+            });
+
+            // $("#btnanimate").click(function () 
+            //  {
+            //     $("#div1").animate({ left: '250px' }, "slow")
+            //     $("#div1").animate({ width: '250px' }, "slow")
+            //     $("#div1").animate({ fontSize: '35px' }, "slow")
+            //     $("#div1").animate({ top: '250px' }, "slow")
+            //     $("#div1").animate({ height: '250px' }, "slow")
+            // });
+
+    </script>
+    
+</body>
+</html>

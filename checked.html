@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>CHECKED SELECTOR</title>
+      <!-- JQUERY CDN -->
+      <script src="https://code.jquery.com/jquery-3.6.3.js" 
+      integrity="sha256-nQLuAZGRRcILA+6dMBOvcRh5Pe310sBpanc6+QBmyVM=" crossorigin="anonymous"></script>
+
+</head>
+<body>
+
+    <form>
+     
+        <div>
+          <input type="radio" name="b1" value="MS OFFICE">MS OFFICE
+        </div>
+        <div>
+          <input type="radio" name="b1" value="JAVASCRIPT"> JAVASCRIPT
+        </div>
+        <div>
+          <input type="radio" name="b1" value="JQUERY"> JQUERY
+        </div>
+        <div id="log"></div>
+     
+      </form>
+
+      <script>
+      $(document).ready(function()
+      {
+      $("input").click(function()
+     {
+     $("#log").html($("input:checked").val() + " is Checked!" );
+      });  
+      });
+      </script>
+
+</body>
+</html>

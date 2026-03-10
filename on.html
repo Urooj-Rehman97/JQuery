@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Function</title>
+    <script src="jquery.js"></script>
+    <style>
+        #div1
+         {
+            border: 2px solid black;
+            background-color: aquamarine;
+            height: 100px;
+            width: 100px;
+            text-align: center;
+            padding: 25px;
+        }
+    </style>
+
+</head>
+<body>
+
+    
+    <div id="div1">
+        <h2>GOOD BYE 2022!</h2>
+    </div>
+
+    <br>
+   
+    <!-- <button type="submit" id="btnoff">Off Method</button> -->
+
+    <script>
+
+ //on and off method
+
+$("#div1").on({
+"click": function() 
+{
+    $(this).css("background", "red");
+},
+
+"mouseenter":function() 
+{
+    $(this).css("background", "orange");
+},
+
+"mouseleave": function() 
+{
+    $(this).css("background", "green");
+}
+
+});
+
+
+$("#btnoff").click(function () 
+{
+    $("#div1").off("mouseenter mouseleave");
+});
+
+</script>  
+</body>
+</html>

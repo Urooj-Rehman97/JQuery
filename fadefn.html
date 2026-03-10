@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <script src="jquery.js"></script>
+    <style>
+    
+    #box1
+{
+    width:300px;
+    height:300px;
+    display:none;
+    background-color: maroon;
+}
+
+#box2
+{
+    width:300px;
+    height:300px;
+    display:none;
+    background-color: lightblue;
+}   
+
+#box3
+{
+    width:300px;
+    height:300px;
+    display:none;
+    background-color: lightcoral;
+}
+
+    
+   </style>
+
+</head>
+<body>
+
+    <button type="submit" id="btn">Fade Functions</button><br><br>
+
+    <div id="box1"><img src="https://images.pexels.com/photos/1259614/pexels-photo-1259614.jpeg?auto=compress&cs=tinysrgb&w=600" width="300px" height="300px"></div><br>
+    <div id="box2"><img src="https://images.pexels.com/photos/2526105/pexels-photo-2526105.jpeg?auto=compress&cs=tinysrgb&w=600" width="300px" height="300px"></div><br>
+    <div id="box3"><img src="https://images.pexels.com/photos/431722/pexels-photo-431722.jpeg?auto=compress&cs=tinysrgb&w=600" width="300px" height="300px"></div>
+  
+
+    <script>
+
+//  for fadein display should be none
+    
+          $("#btn").click(function()
+          {
+            $("#box1").fadeIn();
+            $("#box2").fadeIn("slow");
+            $("#box3").fadeIn(3000);
+          });
+
+    // for fadeout display should be none
+
+    //   $("button").click(function()
+    // {
+    //      $("#box1").fadeOut();
+    //      $("#box2").fadeOut("slow");
+    //      $("#box3").fadeOut(3000);
+    //    });
+   
+    //   $("button").click(function()
+    //   {
+    //     $("#box1").fadeToggle();
+    //     $("#box2").fadeToggle("slow");
+    //     $("#box3").fadeToggle(3000);
+    //   });
+   
+
+//    $("button").click(function()
+//   {
+//     $("#box1").fadeTo("slow", 0.15);
+//     $("#box2").fadeTo("slow", 0.4);
+//     $("#box3").fadeTo("slow", 0.7);
+//   });
+
+    </script>
+    
+</body>
+</html>

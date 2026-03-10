@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>JQUERY FUNCTIONS</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+    <style>
+    
+        #div1
+              {
+                height: 17%;
+                width: 120px;
+                background-color: rgb(104, 90, 9);
+                color:whitesmoke;
+                border: 4px solid whitesmoke;
+                text-align: center;
+                padding: 30px;
+                margin:10px;
+             }
+
+             button
+             {
+               padding: 10px;
+               background-color: rgb(27, 27, 27);
+               color:rgb(104, 90, 9);
+               font-weight: bolder;
+               border-radius: 8%;
+               border : none;
+             }
+        
+       </style>
+
+</head>
+<body>
+    
+    <div id="div1">
+        <h2>HELLO JQUERY!</h2>
+    </div> 
+
+    <br>
+    <br>
+
+    <button type="submit" id="btn">APPEND</button>
+    <button type="submit" id="btn1">PREPEND</button>
+    <button type="submit" id="btn2">APPENDTO</button>
+
+    <script>
+    
+    $('document').ready(function()
+    {
+       $('#btn').click(function()
+       {
+            $('#div1').append("<h6>GOOD WORK!</h5>");
+       });
+    });
+
+    $('document').ready(function()
+    {
+       $('#btn1').click(function()
+       {
+            $('#div1').prepend("<h6>WELLDONE!</h5>");
+       });
+    });
+
+    $('document').ready(function()
+    {
+       $('#btn2').click(function()
+       {
+            $('<h6>It Works!</h5>').appendTo("h2");
+       });
+    });
+    
+    </script>
+
+</body>
+</html>

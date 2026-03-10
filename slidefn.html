@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Slide Function</title>
+    <script src="jquery.js"></script>
+    <style>
+    
+        #div1
+              {
+                height: 15%;
+                width: 100px;
+                background-color: rgb(38, 168, 125);
+                border: 4px solid black;
+                text-align: center;
+                padding: 30px;
+             }
+        
+       </style>
+    
+</head>
+<body>
+
+      <div id="div1">
+        <h2>HELLO WORLD!</h2>
+    </div> 
+
+    <br>
+    <br>
+
+    <button type="submit" id="btnslide">slideup</button>
+    <button type="submit" id="btndown">slidedown</button>
+    <button type="submit" id="slidetoggle">slideToggle</button>
+
+    <script>
+    
+     //slideup, slidedown, slidetoggle
+ 
+    $(document).ready(function()
+    {
+        $("#btnslide").click(function () 
+          {
+                $("#div1").slideUp();
+            });
+
+            $("#btndown").click(function () 
+            {
+                $("#div1").slideDown();
+            });
+
+            $("#slidetoggle").click(function ()
+            {
+                $("#div1").slideToggle();
+            });
+    });
+
+</script>
+</body>
+</html>
